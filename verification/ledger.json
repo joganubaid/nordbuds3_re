@@ -1,0 +1,39 @@
+{
+  "assumptions": [
+    {
+      "dependent_results": "all address-to-byte mappings",
+      "id": "A1",
+      "probe": "SHA-256 of both inputs pinned in this ledger; OTA repack is bit-exact",
+      "text": "the decoded image is the LZMA-unpacked payload of the OTA package; high-entropy regions in the tail are SBC prompt audio, not remaining encryption (see docs/decryption.md and docs/prompt-table.md)"
+    },
+    {
+      "dependent_results": "byte-level fidelity checks",
+      "id": "A2",
+      "probe": "ROM segment size equals decompressed image size (1821672 B)",
+      "text": "IDA ROM VA = file offset + 0x2C010000"
+    },
+    {
+      "dependent_results": "C reconstruction claims",
+      "id": "A3",
+      "probe": "per-function differential execution (not yet available in this checkout)",
+      "text": "Hex-Rays output is a faithful semantic rendering of the ARM/Thumb code"
+    }
+  ],
+  "counts": {
+    "ida_functions": 8190,
+    "indexed_decompiled_functions": 8132,
+    "pending_c": 8124,
+    "reconstructed_c": 8
+  },
+  "evidence_policy": "IDA addresses and original bytes override decompiler prose; finite host tests are not whole-firmware equivalence",
+  "function_index": "verification/function_index.json",
+  "objective": "reconstruct the Bestechnic TWS firmware in verifiable C",
+  "reference": {
+    "decompressed_image_sha256": "31f10ce5c59fdaa16a673447860a7d55659067e202eb36670c4df5b335e3803f",
+    "encrypted_image_sha256": "88d4cdd5ddf5f97b6b6fe9e4744823b5eaed26f1674c39406fb7ff9f4d112c53",
+    "file_offset_formula": "file_offset = virtual_address - 0x2C010000",
+    "flash_base": "0x2C010000",
+    "ram_base": "0x20000000"
+  },
+  "status": "indexed; 8/8132 functions reconstructed in C"
+}

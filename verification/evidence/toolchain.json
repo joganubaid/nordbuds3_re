@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "crypto_signature_inventory": {
+      "detail": "AES_SBOX=2 INV=1 SHA256_K=2 CRC32=2 rsa=False",
+      "result": "PASS"
+    },
+    "make_check": {
+      "detail": "host tests: 5 groups passed (8 reconstructed functions) | fidelity: PASS \u2014 8/8132 functions tagged (0.098%) | Ran 18 tests | OK",
+      "result": "PASS"
+    },
+    "ota_and_prompt_verify": {
+      "detail": "OTA: 14 chunks, 1821672 B image, CRC32 0xD893F740 (PASS) Descriptors: A=21 B=21 total=42 SBC: 42 streams, 6906 frames validated Shared payload groups: 17 verify: PASS",
+      "result": "PASS"
+    },
+    "ota_bit_exact_roundtrip": {
+      "detail": "repacked sha256=88d4cdd5ddf5f97b",
+      "result": "PASS"
+    },
+    "pinned_inputs": {
+      "detail": "OTA 88d4cdd5ddf5 / image 31f10ce5c59f",
+      "result": "PASS"
+    }
+  },
+  "crypto_signatures": {
+    "AES_INV_SBOX": 1,
+    "AES_RCON": 6,
+    "AES_SBOX": 2,
+    "CRC32_TABLE_LE": 2,
+    "SHA256_IV_LE": 2,
+    "SHA256_K_LE": 2,
+    "STR_AES": 1,
+    "STR_ECC": 2
+  },
+  "result": "PASS"
+}

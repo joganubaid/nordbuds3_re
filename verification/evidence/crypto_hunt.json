@@ -1,0 +1,144 @@
+{
+  "base_va": 738263040,
+  "image_sha256": "31f10ce5c59fdaa16a673447860a7d55659067e202eb36670c4df5b335e3803f",
+  "image_size": 1821672,
+  "rsa_evidence": false,
+  "signatures": [
+    {
+      "algorithm": "AES",
+      "count": 2,
+      "examples": [
+        {
+          "file_offset": 1351080,
+          "va": 739614120
+        },
+        {
+          "file_offset": 1789788,
+          "va": 740052828
+        }
+      ],
+      "note": "standard forward S-box",
+      "signature": "AES_SBOX"
+    },
+    {
+      "algorithm": "AES",
+      "count": 1,
+      "examples": [
+        {
+          "file_offset": 1789532,
+          "va": 740052572
+        }
+      ],
+      "note": "standard inverse S-box",
+      "signature": "AES_INV_SBOX"
+    },
+    {
+      "algorithm": "AES",
+      "count": 6,
+      "examples": [
+        {
+          "file_offset": 586696,
+          "va": 738849736
+        },
+        {
+          "file_offset": 1789277,
+          "va": 740052317
+        },
+        {
+          "file_offset": 1789328,
+          "va": 740052368
+        },
+        {
+          "file_offset": 1789379,
+          "va": 740052419
+        },
+        {
+          "file_offset": 1789430,
+          "va": 740052470
+        },
+        {
+          "file_offset": 1789481,
+          "va": 740052521
+        }
+      ],
+      "note": "GF(2^8) doubling table beginning with 2^-1 (also plain 010204...1b36)",
+      "signature": "AES_RCON"
+    },
+    {
+      "algorithm": "SHA-256",
+      "count": 2,
+      "examples": [
+        {
+          "file_offset": 1282812,
+          "va": 739545852
+        },
+        {
+          "file_offset": 1790048,
+          "va": 740053088
+        }
+      ],
+      "note": "first eight big-endian round constants stored little-endian",
+      "signature": "SHA256_K_LE"
+    },
+    {
+      "algorithm": "SHA-256",
+      "count": 2,
+      "examples": [
+        {
+          "file_offset": 505428,
+          "va": 738768468
+        },
+        {
+          "file_offset": 1119220,
+          "va": 739382260
+        }
+      ],
+      "note": "initial hash words",
+      "signature": "SHA256_IV_LE"
+    },
+    {
+      "algorithm": "CRC-32",
+      "count": 2,
+      "examples": [
+        {
+          "file_offset": 1350024,
+          "va": 739613064
+        },
+        {
+          "file_offset": 1497560,
+          "va": 739760600
+        }
+      ],
+      "note": "standard reflected CRC table",
+      "signature": "CRC32_TABLE_LE"
+    },
+    {
+      "algorithm": "AES",
+      "count": 1,
+      "examples": [
+        {
+          "file_offset": 1435966,
+          "va": 739699006
+        }
+      ],
+      "note": "case-insensitive ASCII substring",
+      "signature": "STR_AES"
+    },
+    {
+      "algorithm": "ECC",
+      "count": 2,
+      "examples": [
+        {
+          "file_offset": 1210360,
+          "va": 739473400
+        },
+        {
+          "file_offset": 1371564,
+          "va": 739634604
+        }
+      ],
+      "note": "case-insensitive ASCII substring",
+      "signature": "STR_ECC"
+    }
+  ]
+}

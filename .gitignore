@@ -1,0 +1,26 @@
+# Build output
+build/
+*.o
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# IDA databases and scratch files
+*.i64
+*.id0
+*.id1
+*.nam
+*.til
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.tmp

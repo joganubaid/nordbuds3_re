@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nordbuds3-re"
+version = "0.1.0"
+description = "Reverse engineering tooling, evidence and partial C reconstruction for the OnePlus Nord Buds 3 (Bestechnic) firmware"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = [
+    "reverse-engineering",
+    "firmware",
+    "bestechnic",
+    "oneplus",
+    "nord-buds-3",
+    "arm",
+    "thumb-2",
+    "sbc",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: C",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Embedded Systems",
+]
+dependencies = []
+
+[project.optional-dependencies]
+crypto = ["cryptography>=41"]
+
+[project.scripts]
+nordbuds3-prompt = "tools.prompt_tool:main"
+nordbuds3-crypto = "tools.crypto_hunt:main"
+nordbuds3-fidelity = "tools.verify_fidelity:main"
+
+[tool.setuptools]
+packages = ["tools"]

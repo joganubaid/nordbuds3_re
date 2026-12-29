@@ -1,0 +1,83 @@
+{
+  "coverage_percent": 0.098,
+  "image": "firmware/nordbuds3_firmware_decompressed.bin",
+  "image_sha256": "31f10ce5c59fdaa16a673447860a7d55659067e202eb36670c4df5b335e3803f",
+  "indexed_functions": 8132,
+  "problems": [],
+  "reconstructed": [
+    {
+      "address": "0x2C0101B0",
+      "body_sha256": "4c5068b7f4e55ae610287ab36b2d8908a94ac2f6a44dde7598fb500e1125af84",
+      "decompiler_name": "sub_2C0101B0",
+      "original_bytes_sha256": "40cc89cb7d06f2e2e35fd9fe9d6f08ffe25569566190193fb5b6ee457a96e332",
+      "size": 26,
+      "source": "src/lowlevel/system.c",
+      "status": "reconstructed_c"
+    },
+    {
+      "address": "0x2C010230",
+      "body_sha256": "952f6db1711468fb051bc54b639eed52f3dfc242f3193a2f3cd8af5f4a906e5b",
+      "decompiler_name": "sub_2C010230",
+      "original_bytes_sha256": "0d98e6b9e2dec06f3484a63af6f80524ef758401377403e07d6295ef474a30da",
+      "size": 54,
+      "source": "src/lowlevel/system.c",
+      "status": "reconstructed_c"
+    },
+    {
+      "address": "0x2C01026C",
+      "body_sha256": "e6a4e46cd367e25f7279bfd030cdc6212ce00db4bf3766dd02eabc538cf16747",
+      "decompiler_name": "sub_2C01026C",
+      "original_bytes_sha256": "daf3e161b9b1caecde7144c013ffc757b237da7d4f885be5e31a7175c209ffe2",
+      "size": 54,
+      "source": "src/lowlevel/system.c",
+      "status": "reconstructed_c"
+    },
+    {
+      "address": "0x2C0102A8",
+      "body_sha256": "d6418778ba1ce60288d7d11c3f82d20f87d97d518a27371d2770d0a962207117",
+      "decompiler_name": "sub_2C0102A8",
+      "original_bytes_sha256": "ef78fe61c6aab0ee899af94d017caad41981223385a4a044262c974e41a60530",
+      "size": 52,
+      "source": "src/lowlevel/system.c",
+      "status": "reconstructed_c"
+    },
+    {
+      "address": "0x2C0102E4",
+      "body_sha256": "747a672719678f271b661db686fe5a3ec9b4f3088e5a91c30f10b06d66999582",
+      "decompiler_name": "sub_2C0102E4",
+      "original_bytes_sha256": "767d4ee94a9c9b53dc463326ea0958f1ae00e691b5ed9c42b383ce1869988818",
+      "size": 20,
+      "source": "src/lowlevel/system.c",
+      "status": "reconstructed_c"
+    },
+    {
+      "address": "0x2C0102F8",
+      "body_sha256": "68a7cc3803b95fbb1b0adfea7eb4a90d9a7382d24425330c5ab457d4b5e876da",
+      "decompiler_name": "sub_2C0102F8",
+      "original_bytes_sha256": "c80ef0b82f664fea20e193ffe9ec7d97d0a8cc4ce5d10ecca63aefac27608cbb",
+      "size": 16,
+      "source": "src/lowlevel/system.c",
+      "status": "reconstructed_c"
+    },
+    {
+      "address": "0x2C010308",
+      "body_sha256": "ae4685e98dec5b86cf80dd75cf9af7a1027d55696ccc431967c3aded61f82dec",
+      "decompiler_name": "sub_2C010308",
+      "original_bytes_sha256": "a2c586f0d50d15bf6b60e6a104564da6b7c0b14d7bcc22a979713e0d9901e824",
+      "size": 84,
+      "source": "src/lowlevel/system.c",
+      "status": "reconstructed_c"
+    },
+    {
+      "address": "0x2C010364",
+      "body_sha256": "45d0b6e3566b96ff092831b6e3da51afd33213adced9358f7c3c82fb9e579fcb",
+      "decompiler_name": "sub_2C010364",
+      "original_bytes_sha256": "f8d57c977e6dd32335ba9f48bc0bd72a7d127aac15137b5e575490c955cb726c",
+      "size": 76,
+      "source": "src/lowlevel/system.c",
+      "status": "reconstructed_c"
+    }
+  ],
+  "reconstructed_functions": 8,
+  "result": "PASS"
+}
